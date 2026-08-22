@@ -1,17 +1,132 @@
-# mystudyplanner
+# My Study Planner
 
-A new Flutter project.
+A modern Flutter-based study planning application designed to help students organize study goals, prioritize subjects, track study hours, manage deadlines, and monitor academic progress.
 
-## Getting Started
+The application uses **Flutter and Dart** for the frontend and communicates with a **PHP/MySQL backend API** for persistent data storage.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 📚 Table of Contents
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- [About the Project](#about-the-project)
+- [Features](#features)
+- [Technology Stack](#technology-stack)
+- [System Architecture](#system-architecture)
+- [Project Structure](#project-structure)
+- [Application Components](#application-components)
+- [Dashboard](#dashboard)
+- [Study Goals](#study-goals)
+- [Priority Management](#priority-management)
+- [Progress Tracking](#progress-tracking)
+- [Search and Filtering](#search-and-filtering)
+- [Deadlines](#deadlines)
+- [Logging Study Hours](#logging-study-hours)
+- [Backend API](#backend-api)
+- [Database](#database)
+- [Prerequisites](#prerequisites)
+- [Installation](#installation)
+- [Backend Setup](#backend-setup)
+- [API Configuration](#api-configuration)
+- [Running the Application](#running-the-application)
+- [Building the Application](#building-the-application)
+- [Validation](#validation)
+- [Error Handling](#error-handling)
+- [Future Improvements](#future-improvements)
+- [Learning Objectives](#learning-objectives)
+- [Author](#author)
+- [License](#license)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 📖 About the Project
+
+**My Study Planner** is a student-focused academic productivity application developed with Flutter.
+
+The application allows students to create and manage study goals based on subjects, planned study hours, priority levels, and deadlines.
+
+Students can also record the actual number of hours they have studied and monitor their progress through individual progress bars and an overall dashboard.
+
+The application communicates with a PHP API and MySQL database, allowing study information to be stored persistently rather than only within the application session.
+
+---
+
+## ✨ Features
+
+### 🎯 Study Goal Management
+
+Users can:
+
+- Add new study goals
+- Edit existing study goals
+- Delete study goals
+- Mark goals as completed
+- Mark completed goals as unfinished
+- Set planned study hours
+- Add optional deadlines
+- Assign priorities to goals
+
+---
+
+### 📊 Study Progress Tracking
+
+The application provides study progress tracking for each goal.
+
+Users can:
+
+- Set planned study hours
+- Record hours actually studied
+- View individual goal progress
+- View total planned hours
+- View total studied hours
+- View completed goals
+- View overall completion percentage
+
+---
+
+### 🚩 Priority Management
+
+Each study goal can have one of three priority levels:
+
+- 🔴 High
+- 🟠 Medium
+- 🟢 Low
+
+Goals are automatically organized according to completion status and priority.
+
+The sorting order is:
+
+1. Uncompleted High-priority goals
+2. Uncompleted Medium-priority goals
+3. Uncompleted Low-priority goals
+4. Completed goals
+
+---
+
+### 🔎 Search and Filtering
+
+Users can quickly find study goals using the search feature.
+
+The application supports searching by subject name.
+
+Users can also filter goals by priority:
+
+- All
+- High
+- Medium
+- Low
+
+Search and priority filtering can be used together.
+
+---
+
+### 📅 Deadline Management
+
+Users can optionally add deadlines to study goals.
+
+Example:
+
+```text
+Subject: Mathematics
+Study Hours: 10
+Priority: High
+Deadline: Dec 15
