@@ -1,5 +1,14 @@
 # My Study Planner
 
+
+
+**Student Name:** Archie K Gonwoe Jr  
+**Registration Number:** 23686/2024  
+**Course:** Advance Maobile Application 
+**Institution:** UNIVERSITY OF LAY ADVENTISTS OF KIGALI (UNILAK)
+
+---
+
 A modern Flutter-based study planning application designed to help students organize study goals, prioritize subjects, track study hours, manage deadlines, and monitor academic progress.
 
 The application uses **Flutter and Dart** for the frontend and communicates with a **PHP/MySQL backend API** for persistent data storage.
